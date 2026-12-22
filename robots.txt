@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sabak-miami.pages.dev/sitemap.xml
