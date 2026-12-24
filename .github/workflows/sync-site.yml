@@ -1,0 +1,32 @@
+name: sync-site
+on:
+  push:
+    paths:
+      - site.zip
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand site.zip into the branch
+        run: |
+          shopt -s dotglob
+          for f in *; do
+            case "$f" in
+              .github|site.zip|.git) ;;
+              *) rm -rf "$f" ;;
+            esac
+          done
+          unzip -qo site.zip
+          rm -f site.zip
+          touch .nojekyll
+      - name: Commit and push
+        run: |
+          git config user.name "site-sync"
+          git config user.email "site-sync@users.noreply.github.com"
+          git add -A
+          git commit -m "sync site from build" || echo "nothing to commit"
+          git push
