@@ -1,3 +1,4 @@
+var SRCSRC=(function(){var p=location.pathname;if(p.indexOf('/app/')===0)return 'qr';if(p.indexOf('/our-work/')===0)return 'yt';if(p.indexOf('/links/')===0)return 'gbp';if(p.indexOf('/areas/')===0||p.indexOf('/plumber-')===0)return 'dir';return 'site'})();
 (function(){
   // ── GA4: أحداث التحويلات ─────────────────────────────
   function gaEvent(name, params){
@@ -174,7 +175,7 @@
       if(name)    lines.push('الاسم: ' + name);
       if(phone)   lines.push('التليفون: ' + phone);
       var tag = srcTag(SRC); if(tag) lines.push('', tag);
-      var url = 'https://wa.me/201283482864?text=' + encodeURIComponent(lines.join('\n'));
+      var url = 'https://wa.me/201283482864?src='+SRCSRC+'&text=' + encodeURIComponent(lines.join('\n'));
       var win = null;
       try { win = window.open(url, '_blank'); } catch(e){}
       if(!win) window.location.href = url;

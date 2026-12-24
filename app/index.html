@@ -21,8 +21,8 @@ src="https://www.facebook.com/tr?id=4762364294022716&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ثبّت تطبيق سباك ميامي — أندرويد و آيفون</title>
-<meta name="description" content="ثبّت تطبيق سباك ميامي بضغطة واحدة: كشف تسريبات وسباكة متكاملة في ميامي والإسكندرية. اتصل أو كلّمنا على واتساب 01283482864.">
+<title>ثبّت الموقع على شاشتك — سباك ميامي</title>
+<meta name="description" content="ثبّت موقع سباك ميامي على شاشة موبايلك بخطوتين: أندرويد وآيفون. كشف تسريبات وسباكة متكاملة في ميامي والإسكندرية. اتصل أو كلّمنا على واتساب 01283482864.">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#070e20">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -50,11 +50,11 @@ src="https://www.facebook.com/tr?id=4762364294022716&ev=PageView&noscript=1"
   .qr { display:flex; flex-direction:column; align-items:center; gap:8px; margin:26px auto 0; }
   .qr img { display:block; width:190px; height:auto; background:#fff; padding:10px; border-radius:16px; }
   .qr p { margin:0; font-size:.88rem; color:var(--ink2); text-align:center; }
-  .stores { margin:30px auto 0; padding:16px 18px; border:1px dashed var(--hair); border-radius:16px; text-align:center; max-width:420px; }
-  .stores b { display:block; color:var(--gold); font-size:.95rem; margin-bottom:4px; }
-  .stores span { color:var(--ink2); font-size:.82rem; }
-  .apkline { text-align:center; margin:26px 0 0; font-size:.8rem; color:#7d89ab; }
-  .apkline a { color:#8e9bc0; text-decoration:underline; text-underline-offset:3px; }
+  .steps { display:grid; gap:12px; margin:22px auto 0; max-width:460px; }
+  .step { border:1px dashed var(--hair); border-radius:16px; padding:14px 16px; background:rgba(255,255,255,.03); text-align:right; }
+  .step b { display:block; color:var(--gold); font-size:.95rem; margin-bottom:6px; }
+  .step ol { margin:0; padding-inline-start:1.15rem; color:var(--ink2); font-size:.9rem; }
+  .step li { margin:3px 0; }
   .foot { text-align:center; margin:26px 0 0; font-size:.8rem; color:#7d89ab; }
   .foot a { color:#8e9bc0; text-decoration:none; margin:0 6px; }
 </style>
@@ -71,29 +71,44 @@ src="https://www.facebook.com/tr?id=4762364294022716&ev=PageView&noscript=1"
   <a class="brand" href="/"><img class="mark" src="/assets/img/brand-mark.webp" alt="" width="30" height="34" loading="lazy">سباك ميامي</a>
 
   <section class="hero">
-    <img class="app" src="/assets/icons/icon-512.png" alt="أيقونة تطبيق سباك ميامي" loading="lazy">
-    <h1>تطبيق سباك ميامي</h1>
-    <p class="lead">نفس الموقع، على شاشتك، بضغطة واحدة. كشف تسريبات وسباكة متكاملة في ميامي والإسكندرية.</p>
+    <img class="app" src="/assets/icons/icon-512.png" alt="أيقونة موقع سباك ميامي" loading="lazy">
+    <h1>ثبّت الموقع على شاشتك</h1>
+    <p class="lead">سباك ميامي يبقى أيقونة على شاشة موبايلك، تفتحه بضغطة واحدة من غير ما تدوّر على اللينك. كشف تسريبات وسباكة متكاملة في ميامي والإسكندرية.</p>
 
     <div class="cta">
-      <button class="btn btn-gold" type="button" id="installBtn">ثبّت التطبيق</button>
-      <a class="btn btn-wa" href="https://wa.me/201283482864" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+      <button class="btn btn-gold" type="button" id="installBtn">ثبّت الموقع</button>
+      <a class="btn btn-wa" href="https://wa.me/201283482864?src=qr" target="_blank" rel="noopener">كلّمنا على واتساب</a>
       <a class="btn btn-ghost" href="tel:+201283482864">اتصل على 01283482864</a>
     </div>
-    <p class="hint" id="installHint" hidden>من قائمة المتصفح اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p>
+    <p class="hint" id="installHint" hidden>لو الزر مش ظاهر عندك، اتبع خطوات التثبيت تحت حسب نوع موبايلك.</p>
 
     <div class="qr">
-      <a href="/app/" style="display:block"><img src="/app/qr.png" alt="كيو آر كود تحميل تطبيق سباك ميامي" width="190" height="190" loading="lazy"></a>
-      <p>امسح الكود وحمّل التطبيق من هنا مجانًا</p>
+      <a href="/links/" style="display:block"><img src="/assets/qr-links.png" alt="كيو آر كود روابط التواصل في صفحة واحدة" width="190" height="190" loading="lazy"></a>
+      <p>امسح الكود وكل روابط التواصل في صفحة واحدة</p>
     </div>
 
-    <div class="stores">
-      <b>قريب على المتاجر</b>
-      <span>Google Play · Galaxy Store · AppGallery · Amazon</span>
+    <div class="steps">
+      <div class="step">
+        <b>أندرويد — متصفح Chrome</b>
+        <ol>
+          <li>افتح الموقع من متصفح Chrome.</li>
+          <li>دوس على النقط التلاتة (⋮) فوق على اليمين.</li>
+          <li>اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</li>
+          <li>أكّد، والأيقونة هتظهر على شاشتك.</li>
+        </ol>
+      </div>
+      <div class="step">
+        <b>آيفون — متصفح Safari</b>
+        <ol>
+          <li>افتح الموقع من متصفح Safari.</li>
+          <li>دوس على زر المشاركة (المربع اللي فيه سهم لفوق).</li>
+          <li>اختار «إضافة إلى الشاشة الرئيسية».</li>
+          <li>دوس «إضافة»، والأيقونة هتظهر على شاشتك.</li>
+        </ol>
+      </div>
     </div>
+    <p class="hint">مفيش تحميل ومفيش تسجيل — نفس الموقع، بس على شاشتك.</p>
   </section>
-
-  <p class="apkline">نسخة APK للأجهزة القديمة: <a href="/app/sabak-miami.apk" download="sabak-miami.apk">تحميل</a></p>
 
   <p class="foot"><a href="/">الموقع</a> · <a href="/services/">الخدمات</a> · <a href="/privacy/">سياسة الخصوصية</a></p>
 </div>
@@ -104,7 +119,7 @@ src="https://www.facebook.com/tr?id=4762364294022716&ev=PageView&noscript=1"
   var hint = document.getElementById('installHint');
   var deferred = null;
   var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-  if (standalone) { btn.textContent = 'التطبيق متثبت على جهازك'; }
+  if (standalone) { btn.textContent = 'الموقع متثبت على شاشتك'; }
   window.addEventListener('beforeinstallprompt', function(e){
     e.preventDefault();
     deferred = e;
@@ -119,7 +134,7 @@ src="https://www.facebook.com/tr?id=4762364294022716&ev=PageView&noscript=1"
     if (!standalone) { hint.hidden = false; }
   });
   window.addEventListener('appinstalled', function(){
-    btn.textContent = 'التطبيق متثبت على جهازك';
+    btn.textContent = 'الموقع متثبت على شاشتك';
     hint.hidden = true;
   });
 })();
@@ -131,5 +146,6 @@ var tag='['+(L[c]||('من '+c))+']';
 function go(){var a=document.querySelectorAll('a[href*="wa.me"],a[href*="api.whatsapp.com"]');for(var i=0;i<a.length;i++){var h=a[i].getAttribute('href');if(h&&!/[?&]src=/.test(h))a[i].setAttribute('href',h+(h.indexOf('?')>-1?'&':'?')+'src='+encodeURIComponent(c)+'&text='+encodeURIComponent(tag))}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
 </script>
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"5e8d5f292407b013553740ffac104a20"})});</script>
 </body>
 </html>
