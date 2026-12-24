@@ -14,7 +14,8 @@ jobs:
       - name: Expand newest build zip into the branch
         run: |
           shopt -s dotglob
-          Z=$(git log -1 --name-only --pretty=format: -- 'builds/' | grep '\.zip$' | head -1)
+          Z=$(ls builds/*.zip | sort | tail -1)
+          echo "using $Z"
           for f in *; do
             case "$f" in
               .github|builds|.git) ;;
@@ -27,6 +28,10 @@ jobs:
         run: |
           git config user.name "site-sync"
           git config user.email "site-sync@users.noreply.github.com"
+          Z=$(ls builds/*.zip | sort | tail -1)
+          for z in builds/*.zip; do
+            if [ "$z" != "$Z" ]; then git rm -q "$z"; fi
+          done
           git add -A
           git commit -m "sync site from builds" || echo "nothing to commit"
           git push
