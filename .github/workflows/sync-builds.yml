@@ -14,7 +14,7 @@ jobs:
       - name: Expand newest build zip into the branch
         run: |
           shopt -s dotglob
-          Z=$(ls builds/*.zip | sort | tail -1)
+          Z=$(git log -1 --name-only --pretty=format: -- 'builds/' | grep '\.zip$' | head -1)
           for f in *; do
             case "$f" in
               .github|builds|.git) ;;
