@@ -1,0 +1,32 @@
+name: sync-builds
+on:
+  push:
+    paths:
+      - 'builds/*.zip'
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand newest build zip into the branch
+        run: |
+          shopt -s dotglob
+          Z=$(ls -t builds/*.zip | head -1)
+          for f in *; do
+            case "$f" in
+              .github|builds|.git) ;;
+              *) rm -rf "$f" ;;
+            esac
+          done
+          unzip -qo "$Z"
+          touch .nojekyll
+      - name: Commit and push
+        run: |
+          git config user.name "site-sync"
+          git config user.email "site-sync@users.noreply.github.com"
+          git add -A
+          git commit -m "sync site from builds" || echo "nothing to commit"
+          git push
