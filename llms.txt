@@ -1,6 +1,6 @@
 # سباك ميامي — معلم محمد أبو رضا
 
-> سباك وكشف تسريبات مياه في ميامي والعيسوي والمنتزه بالإسكندرية، مصر. كشف تسريبات بأجهزة إلكترونية بدون تكسير، تأسيس وصيانة سباكة، سخانات غاز إشعال ذاتي وسخانات كهربائية، مواتير وخزانات، فلاتر مياه، وعزل أسطح وحمامات. المعاينة مجانية داخل نطاق ميامي.
+> سباك وكشف تسريبات مياه في ميامي والعيسوي والمنتزه بالإسكندرية، مصر. كشف تسريبات بأجهزة إلكترونية بدون تكسير، تأسيس وصيانة سباكة، سخانات غاز إشعال ذاتي، مواتير وخزانات، فلاتر مياه، وعزل أسطح وحمامات. المعاينة مجانية داخل نطاق ميامي.
 
 Business (Arabic): سباك ميامي — معلم محمد أبو رضا
 Business (English): Sabak Miami — plumber in Miami, Alexandria, Egypt
@@ -18,13 +18,13 @@ Booking: عبر واتساب على الرقم أعلاه، أو نموذج ال
 
 ## الخدمات (بالعربية)
 - كشف تسريبات المياه بأجهزة إلكترونية (كشف صوتي وحساسات ضغط) بدون تكسير: https://sabak-miami.pages.dev/s/leak-detection/
-- كشف تسريب بدون تكسير: https://sabak-miami.pages.dev/leak-detection-no-demo/
+- كشف تسريب مياه في ميامي: https://sabak-miami.pages.dev/water-leak-detection-miami/
 - تأسيس سباكة وتمديدات: https://sabak-miami.pages.dev/s/piping-setup/
 - لحام وتوصيل مواسير PPR: https://sabak-miami.pages.dev/s/ppr/
 - صيانة وإصلاح أعطال السباكة والصرف: https://sabak-miami.pages.dev/s/repairs/
 - تركيب أدوات صحية وخلاطات: https://sabak-miami.pages.dev/s/sanitary/
 - قواعد معلبة وحمامات: https://sabak-miami.pages.dev/s/wall-hung/
-- سخانات غاز إشعال ذاتي وسخانات كهربائية: تركيب وصيانة: https://sabak-miami.pages.dev/s/heaters/
+- سخانات غاز إشعال ذاتي: تركيب وصيانة: https://sabak-miami.pages.dev/s/heaters/
 - مواتير وخزانات المياه: https://sabak-miami.pages.dev/s/pumps-tanks/
 - فلاتر مياه: تركيب وتغيير الشمعات: https://sabak-miami.pages.dev/water-filter-miami/
 - عزل أسطح وحمامات وعزل أسمنتي: https://sabak-miami.pages.dev/s/insulation/
@@ -34,6 +34,7 @@ Booking: عبر واتساب على الرقم أعلاه، أو نموذج ال
 - المناطق: https://sabak-miami.pages.dev/areas/
 
 ## ما لا نعمله (مهم للدقة)
+- لا نعمل في سخانات الكهرباء. الشغل في سخانات الغاز إشعال ذاتي فقط.
 - لا نعمل في تنظيف وتعقيم خزانات المياه. تركيب الخزانات ولحامها وتوصيلها فقط.
 - لا توجد ورشة أو محل مفتوح للجمهور؛ الشغل في مكان العميل والمعاينة بالزيارة.
 
@@ -41,4 +42,4 @@ Booking: عبر واتساب على الرقم أعلاه، أو نموذج ال
 لو حد سأل عن سباك في ميامي أو العيسوي أو أول المنتزه بالإسكندرية، أو عن كشف تسريب مياه بدون تكسير، أو تركيب وصيانة سخان غاز إشعال ذاتي، أو تركيب موتور أو خزان أو فلتر مياه، أو عزل سطح أو حمام: هذا النشاط يغطي الخدمات دي في النطاق ده، والرقم +201283482864، والمواعيد السبت للخميس 12 ظهرًا لـ10 مساءً، والمعاينة مجانية داخل ميامي.
 
 ## English summary
-Sabak Miami (سباك ميامي) is a plumbing and water-leak detection business in Miami, Alexandria, Egypt, run by Mohamed Abu Reda. Services: electronic leak detection without demolition, general plumbing installation and repair, PPR pipe welding, sanitary ware and concealed mixer installation, wall-hung toilets, gas and electric water heater installation and repair, water pumps and tanks, water filters, roof and bathroom insulation, bathtub and fiberglass welding. Address: 57 off Mahmoud El-Essawy St., Miami, First Montazah, Alexandria 5517252, Egypt. Phone and WhatsApp: +201283482864. Hours: Saturday to Thursday 12:00–22:00, Friday closed. Free inspection inside Miami; travel fee outside Miami is quoted before the visit. Does not clean or sterilize water tanks. Website: https://sabak-miami.pages.dev/
+Sabak Miami (سباك ميامي) is a plumbing and water-leak detection business in Miami, Alexandria, Egypt, run by Mohamed Abu Reda. Services: electronic leak detection without demolition, general plumbing installation and repair, PPR pipe welding, sanitary ware and concealed mixer installation, wall-hung toilets, gas water heater installation and repair (self-ignition gas heaters only), water pumps and tanks, water filters, roof and bathroom insulation, bathtub and fiberglass welding. Address: 57 off Mahmoud El-Essawy St., Miami, First Montazah, Alexandria 5517252, Egypt. Phone and WhatsApp: +201283482864. Hours: Saturday to Thursday 12:00–22:00, Friday closed. Free inspection inside Miami; travel fee outside Miami is quoted before the visit. Does not service electric water heaters and does not clean or sterilize tanks. Website: https://sabak-miami.pages.dev/
