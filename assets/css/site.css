@@ -226,3 +226,14 @@ a:active,button:active{filter:brightness(1.12)}
 .field select{width:100%;padding:.85rem 1rem;border-radius:14px;border:1.5px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);font-family:inherit;font-size:.95rem;font-weight:600;color:#fff;transition:.25s;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 1rem center;background-size:1.05rem;padding-left:2.6rem}
 .field select:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 4px rgba(87,94,207,.15)}
 .field select option{color:#141f48;background:#fff}
+
+/* prose blocks for long-form service pages */
+.prose{max-width:76ch}
+.prose p{margin:.9em 0;line-height:1.95;color:var(--ink2)}
+.prose p:first-child{margin-top:0}
+.prose ul{margin:1em 0;padding-inline-start:1.35rem;list-style:disc}
+.prose li{margin:.5em 0;line-height:1.9;color:var(--ink2)}
+.prose li::marker{color:var(--cyan)}
+.prose strong{color:var(--ink);font-weight:800}
+.prose a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.prose h2.sec-title{margin-bottom:.7em}
